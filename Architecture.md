@@ -3,4 +3,4 @@ Nile has the following entities:
 * Shop: is the app that the seller uses to create and manage her shop. It is composed by a set of properties (for example products). There are two ways to create a shop.
   * Shop-As-A-WebApp: the in-browser shop allow the seller to create the shop in minutes. The communication between the user and the seller takes places via third-party services; checkout the section ["SaaW"](./SaaW).
   * Shop-As-A-Service: the SAAS needs to be hosted on a server. It allows the seller to communicate with the user through the Nile application enabling advanced services; checkout the section ["SaaS"](./Saas).
-* Instance: is the server that the Nile administrator use to manage the enrolled shops. Nile is composed by multiple instances creating a federation. Each time a new shop joins the network the information is propagated by the instance.
+* Instance: is the server (one in each city) that the Nile administrator of the city use to manage the enrolled shops. Nile is composed by multiple instances creating a federation. Each time a new shop joins the network the information is propagated by the instance.
