@@ -1,7 +1,7 @@
 Nile's architecture was shaped by the ethical vision of the platform:
 * Privacy based: P2P Encrypted communication. Nile cannot gather any information about users and orders.
 * Free: Nile allow the sellers to set up their own payment methods, the users pay them directly, no middle-man means no commissions. Also, the sellers join the platform for free.
-* Simple and realistic: blockchains live in a reality far away from the one of the avarage shop owner, the architecture is based on standard web technologies and IPFS: users and sellers don't need to know what a cryptowallet is to get started.
+* Pragmatic: blockchains live in a reality far away from the one of the avarage shop owner, the architecture is based on standard web technologies and IPFS: users and sellers don't need to know what a cryptowallet is to get started.
 
 Nile has the following entities:
 * Client: is the app that the final user uses to browse Nile. The client parse shops information into a user friendly graphical user interface.
