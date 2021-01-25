@@ -6,4 +6,4 @@ Nile’s architecture is built upon IPFS. We created an infrastructure that work
 
 Nile is a federation of ecommerces: we propose a standard way to publish shops and services information on distributed filesystems. If you already have a store on an external platform you are able to join Nile, discover how reading the section ["federation"](./Introduction).
 
-We suggest you to get started understanding the Nile ["architecture"](./Architecture).
+We suggest you to get started understanding the Nile [architecture](./Architecture).
