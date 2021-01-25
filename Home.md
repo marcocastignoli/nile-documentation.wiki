@@ -1,2 +1,3 @@
-Welcome to the nile-documentation wiki!
-[intro](./Introduction)
+Nile is a **decentralized** and **commission-free** **shopping platform** that promotes **local economies**. Nile is made to be, as far as possible, similar to the online shops you are already using. So, when you search for something, you will not even notice that you are using a decentralized system. Learn how Nile is ["commission free and private"](./Introduction).
+
+Not only on Nile will you find general goods, but also services like car sharing or laundry at home. Nile offers a simple way to start a new business in your city. If you want to learn more, checkout the section ["services"](./Introduction).
