@@ -4,4 +4,6 @@ Not only on Nile will you find general goods, but also services like car sharing
 
 Nile’s architecture is built upon IPFS. We created an infrastructure that works at its best for a metropolitan area. Thus, searching for local services and products is promoted inherently by the technology. Go to the section ["decentralized storage"](./Introduction) to understand how shops and services information are stored.
 
-Nile is a federation of ecommerces: we propose a standard way to publish shops and services information on distributed filesystems. If you already have a store on an external platform you are able to join Nile, discover how reading the section ["federation"](./Introduction)
+Nile is a federation of ecommerces: we propose a standard way to publish shops and services information on distributed filesystems. If you already have a store on an external platform you are able to join Nile, discover how reading the section ["federation"](./Introduction).
+
+We suggest you to get started understanding the Nile ["architecture"](./Architecture).
