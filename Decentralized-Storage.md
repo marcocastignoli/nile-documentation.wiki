@@ -1,4 +1,4 @@
-Nile saves products, shops and cities information on IPFS.
+Nile saves products, shops and cities information on IPFS, in order to understand the following section we suggest you to read [this article](https://docs.ipfs.io/concepts/what-is-ipfs/) from the IPFS documentation.
 
 # A tree of hashes!
 Every node (store) publishes its information in a decentralized storage getting back a unique identifier for that information.
