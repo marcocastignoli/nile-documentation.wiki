@@ -20,6 +20,9 @@ The in-browser shop allow the seller to create the shop in minutes. The communic
 ### Shop-As-A-Service
 The SAAS needs to be hosted on a server. It allows the seller to communicate with the user through the Nile application enabling advanced features; checkout the section ["SaaS"](./Saas).
 
+### Cross-Shops
+Cross-Shops are shops from existing ecommerce platforms, read the section ["Federation"](./Federation) to learn more about them.
+
 ## 3. City instance
 The city instance is the server (one in each city) that the Nile administrator of the city use to manage the enrolled shops. Nile is composed by multiple city instances creating a federation. Each time a new shop joins the network the information is propagated by the city instance.
 Nile can run even if city instances are offline because the information about shops and city instances is stored on a decentralized storage.
