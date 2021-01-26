@@ -1,6 +1,10 @@
 Nile saves products, shops and cities information on IPFS, in order to understand the following section we suggest you to read [this article](https://docs.ipfs.io/concepts/what-is-ipfs/) from the IPFS documentation.
 
-# A tree of hashes!
+## Introduction
+When you publish something on IPFS you receive in exchange an hash. This hash is an unique key that given back to IPFS returns the linked file. The Nile Repository is one key-value file comprehending all the registered cities, the key is the code of the city ("milan") and the value is the hash (QmbFMke1KXqnYyBBWxB74N4c5SBnJMVAiMNRcGu6x1AwQH) linked to the city's shops list. And again, the city's shops list is a key-value file containing as key the code of the shop (its name) and as value the hash linked to the shop information.
+The client initially fetch the Nile repository and then browse cities and shops downloading each time their content from IPFS. In the following paragraph you can see how we create the Nile Repository using IPFS.
+
+## A tree of hashes!
 Every shop publishes its information in a decentralized storage getting back a unique identifier for that information.
 ```bash
 $ ipfs add shop_information.json
