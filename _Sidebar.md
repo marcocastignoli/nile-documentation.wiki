@@ -1,5 +1,6 @@
 * [What is Nile](./Home)
   * [Commission free and private](./Commission-free-and-Private)
+  * [Why decentralized?](./Why-decentralized%3F)
   * [Screenshots](./Screenshots)
 * Technical introduction
   * [Nile's Architecture](./Architecture)
