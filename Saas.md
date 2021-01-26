@@ -1,0 +1,1 @@
+The seller can choose to join the platform with a Shop-As-A-Service allowing her to use advanced [services](./Services).
