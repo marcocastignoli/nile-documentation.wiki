@@ -10,7 +10,7 @@ Every shop publishes its information in a decentralized storage getting back a u
 $ ipfs add shop_information.json
 > shop_information.json added, the unique identifier is QmZtmD2qt6fJot32nabSP3CUjicnypEBz7bHVDhPQt9aAy
 ```
-The unique identifier is then used to register the shop in an instance. Once the instance receives the shop's unique identifier it saves it in a list containing all the shops and their corresponding unique identifier
+The unique identifier is then used to register the shop in an city instance. Once the city instance receives the shop's unique identifier it saves it in a list containing all the shops and their corresponding unique identifier
 ```json
 {
   "shop1": "QmZtmD2qt6fJot32nabSP3CUjicnypEBz7bHVDhPQt9aAy",
@@ -23,17 +23,17 @@ This list is then, again, published in a decentralized storage getting back a an
 $ ipfs add instance_shopslist.json
 > instance_shopslist.json added, the unique identifier is jhGYG7hc78y234y2n42HYGD89n9nyHgg67BBFF7687gG63
 ```
-Finally we, as **Nile foundation**, will create a repository of all the _certified_ instances. So, again, each instance will be listed in a file and the published in a decentralized storage.
+Finally we, as **Nile foundation**, will create a repository of all the _certified_ city instances. So, again, each city instance will be listed in a file and the published in a decentralized storage.
 
-So, to recap. Lets start from the end, the repository of instances:
+So, to recap. Lets start from the end, the repository of city instances:
  ```json
 {
-  "instance1": "jhGYG7hc78y234y2n42HYGD89n9nyHgg67BBFF7687gG63",
-  "instance2": "mtwirsqawjuoloq2gvtyug2tc3jbf5htm2zeo4rsknfiv3",
-  "instance3": "7hc78y234y2oloqn42ioH3jbf5htm2zeo4rsknfivdp46a"
+  "city_instance1": "jhGYG7hc78y234y2n42HYGD89n9nyHgg67BBFF7687gG63",
+  "city_instance2": "mtwirsqawjuoloq2gvtyug2tc3jbf5htm2zeo4rsknfiv3",
+  "city_instance3": "7hc78y234y2oloqn42ioH3jbf5htm2zeo4rsknfivdp46a"
 }
 ```
-If we ask to decentralized storage to get the file related to "instance1" we should receive:
+If we ask to decentralized storage to get the file related to "city_instance1" we should receive:
 ```json
 {
   "shop1": "QmZtmD2qt6fJot32nabSP3CUjicnypEBz7bHVDhPQt9aAy",
