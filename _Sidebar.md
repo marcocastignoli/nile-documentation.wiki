@@ -1,6 +1,5 @@
 * [What is Nile](./Home)
   * [Commission free and Private](./Commission-free-and-Private)
-  * [Services](./Services)
   * [Screenshots](./Screenshots)
 * Technical introduction
   * [Nile's Architecture](./Architecture)
@@ -8,4 +7,5 @@
     * [SaaW](./SaaW)
     * [Federation](./Federation)
   * [Decentralized Storage](./Decentralized-Storage)
+  * [Services](./Services)
   * [Nile product protocol](./Nile-product-protocol)
