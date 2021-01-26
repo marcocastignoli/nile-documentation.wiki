@@ -1,4 +1,4 @@
-Nile's core idea is to publish a repository of shops in a decentralized database, including the contact and payment information of the sellers. The communication between users and sellers starts in the Nile app (the order is created by the app locally) but ends in a third-party messaging application (the order is sent e.g. via Telegram). In this way it becomes impossible for Nile to read orders or put fees on them.
+Nile's core idea is to publish a repository of shops in a [decentralized starge](./Decentralized-storage), including the contact and payment information of the sellers. The communication between users and sellers starts in the Nile app (the order is created by the app locally) but ends in a third-party messaging application (the order is sent e.g. via Telegram). In this way it becomes impossible for Nile to read orders or put fees on them.
 
 ## Communication
 
