@@ -10,7 +10,7 @@ Every shop publishes its information in a decentralized storage getting back a u
 $ ipfs add shop_information.json
 > shop_information.json added, the unique identifier is QmZtmD2qt6fJot32nabSP3CUjicnypEBz7bHVDhPQt9aAy
 ```
-The unique identifier is then used to register the shop in an instance. Once the instance receives the shop's unique identifier it saves it in a list containing all the shops and their corrisponding unique identifier
+The unique identifier is then used to register the shop in an instance. Once the instance receives the shop's unique identifier it saves it in a list containing all the shops and their corresponding unique identifier
 ```json
 {
   "shop1": "QmZtmD2qt6fJot32nabSP3CUjicnypEBz7bHVDhPQt9aAy",
