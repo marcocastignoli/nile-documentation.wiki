@@ -5,7 +5,7 @@ When you publish something on IPFS you receive in exchange an hash. This hash is
 The client initially fetch the Nile repository and then browse cities and shops downloading each time their content from IPFS. In the following paragraph you can see how we create the Nile Repository using IPFS.
 
 ## A tree of hashes!
-Every shop publishes its information in a decentralized storage getting back a unique identifier for that information.
+Every shop publishes its information (following the [Nile Product Protocol](./Nile-product-protocol)) in a decentralized storage getting back a unique identifier for that information.
 ```bash
 $ ipfs add shop_information.json
 > shop_information.json added, the unique identifier is QmZtmD2qt6fJot32nabSP3CUjicnypEBz7bHVDhPQt9aAy
