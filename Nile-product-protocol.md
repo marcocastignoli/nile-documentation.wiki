@@ -1,4 +1,4 @@
-**Note: the protocol is still in alpha phase, expect great changes**
+**Warning! The protocol is still in alpha phase, expect great changes**
 
 The Shop Products file is an array of objects (each object is a product) structured like this:
 
