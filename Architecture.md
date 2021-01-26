@@ -12,7 +12,7 @@ The client is the app that the final user uses to browse Nile. The client parse 
 
 
 ## 2. Shop
-The shop is the app that the seller uses to create and manage her shop. It is composed by a set of properties (for example products) published on the [decentralized storage](./Decentralized-Storage). There are two ways to create a shop.
+The shop is the app that the seller uses to create and manage her shop. It is composed by a set of properties (for example products) published on the [decentralized storage](./Decentralized-Storage). There are three ways to join nile as a shop.
 
 ### Shop-As-A-WebApp
 The in-browser shop allow the seller to create the shop in minutes. The communication between the user and the seller takes places via third-party services; checkout the section ["SaaW"](./SaaW).
