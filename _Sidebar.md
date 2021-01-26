@@ -1,5 +1,5 @@
 * [What is Nile](./Home)
-  * [Commission free and Private](./Commission-free-and-Private)
+  * [Commission free and private](./Commission-free-and-Private)
   * [Screenshots](./Screenshots)
 * Technical introduction
   * [Nile's Architecture](./Architecture)
